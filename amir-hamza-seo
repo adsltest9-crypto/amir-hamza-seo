@@ -1,10 +1,109 @@
-<!DOCTYPE html>
-<html>
+index.html<!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>Amir Hamza - SEO Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amir Hamza | SEO Analyst & Outreach Specialist</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+    
+    /* Navigation */
+    header { background: #0f172a; color: #fff; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
+    .logo { font-size: 1.3rem; font-weight: bold; color: #38bdf8; }
+    nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: #38bdf8; }
+
+    /* Hero Section */
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; text-align: center; padding: 80px 20px; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .hero p { font-size: 1.15rem; color: #94a3b8; max-width: 600px; margin: 0 auto 25px; }
+    .btn { display: inline-block; background: #0284c7; color: #fff; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+    .btn:hover { background: #0369a1; }
+
+    /* Sections */
+    section { padding: 60px 8%; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; font-size: 1.9rem; margin-bottom: 35px; color: #0f172a; }
+
+    /* Services Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card { background: #fff; padding: 25px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-top: 4px solid #0284c7; }
+    .card h3 { margin-bottom: 10px; color: #0f172a; }
+    .card p { font-size: 0.95rem; color: #475569; }
+
+    /* Contact Box */
+    .contact { background: #fff; text-align: center; padding: 45px 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); }
+    .contact p { margin-bottom: 20px; color: #475569; }
+    .contact-links a { margin: 8px; }
+    .btn-outline { background: transparent; border: 2px solid #0284c7; color: #0284c7; }
+    .btn-outline:hover { background: #0284c7; color: #fff; }
+
+    /* Footer */
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 20px; font-size: 0.9rem; margin-top: 40px; }
+  </style>
 </head>
-<body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
-  <h1>Amir Hamza</h1>
-  <p>SEO Analyst | SMM | Link Exchanges | Outreach Specialist</p>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Amir Hamza</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Amir Hamza</h1>
+    <p>SEO Analyst | Link Building & Outreach Specialist | Social Media Management</p>
+    <a href="#contact" class="btn">Work With Me</a>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Link Building & Outreach</h3>
+        <p>High-authority niche outreach, ethical link exchanges, and white-hat backlink strategies to boost organic rankings.</p>
+      </div>
+      <div class="card">
+        <h3>SEO Analysis & Audit</h3>
+        <p>Complete on-page SEO optimization, competitor backlink research, and technical site health improvements.</p>
+      </div>
+      <div class="card">
+        <h3>Social Media Management</h3>
+        <p>Strategic content planning and profile growth to build strong brand visibility and audience engagement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align: center; max-width: 750px; margin: auto; color: #475569;">
+      I help websites, agencies, and businesses grow their search engine visibility through data-driven SEO strategies and genuine relationship-based outreach. My focus is on sustainable, long-term organic traffic rather than shortcuts.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's Connect</h2>
+      <p>Looking to grow your website's authority or collaborate on SEO projects? Reach out directly.</p>
+      <div class="contact-links">
+        <a href="mailto:your-email@example.com" class="btn">Send Email</a>
+        <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Amir Hamza. All Rights Reserved.
+  </footer>
+
 </body>
 </html>
